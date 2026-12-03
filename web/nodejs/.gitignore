@@ -8,3 +8,4 @@ __pycache__/
 *.py[cod]
 *.log
 !RO4_1/lesson5/storage/activity.log
+exports/
